@@ -1,0 +1,313 @@
+
+/*Шрифт*/
+@font-face {
+    font-family: 'MyFont';
+    src: url("Unbounded-VariableFont_wght.ttf")format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* 
+    Основной текст 
+*/
+body {
+    font-size: 14px;
+    font-family: 'MyFont';
+    line-height: 1.6;
+    color: #c7d9df;
+    background-color: #0f2536;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 
+   Заголовки
+ */
+h1 {
+    font-size: 24px;
+    font-family: 'MyFont', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #bdfded;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 18px;
+    font-family: 'MyFont', sans-serif;
+    color: #bdfded;
+    border-bottom: 2px solid #bdfded;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+h3 {
+    
+    font-size: 16px;
+    color: #bdfded;
+    border-bottom: 2px solid #bdfded;
+    
+}
+
+/*
+    4 Список инструментов 
+*/
+.table-of-contents a:hover {
+    color: #3bfffc;
+    text-decoration: underline;
+}
+
+.tech-report-section {
+    color: #c7d9df;
+    text-decoration: underline;
+}
+
+/* 
+   Макет и Секции
+*/
+.main-header {
+    background-color: #121111;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 195, 255, 0.567);
+}
+
+
+.content-container {
+    max-width: 960px;
+    margin: 20px auto;
+    background-color: #121111;
+    padding: 30px;
+    box-shadow: 0 0 10px rgba(0, 195, 255, 0.567);
+    border-radius: 4px;
+}
+
+.article-section {
+    margin-bottom: 40px;
+    clear: both; 
+    
+}
+
+/* 
+    Ссылки (внутренние и внешние)
+*/
+   
+   .table-of-contents {
+    background-color: #121111;
+    box-shadow: 0 0 10px rgba(0, 195, 255, 0.567);
+    padding: 10px 25px;
+    margin: 20px auto;
+    max-width: 970px;
+    border-radius: 4px;
+}
+
+.table-of-contents a {
+    color: #3f9cff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s ease-in-out;
+}
+
+
+/* 
+   Изображения
+*/
+
+/* По левому краю с обтеканием */
+.img-left {
+    float: left;
+    width: 200px;
+    height: auto;
+    margin-right: 20px;
+    margin-bottom: 15px;
+    border: 3px solid #bdfded;
+    border-radius: 4px;
+}
+
+/* По правому краю с обтеканием */
+.img-right {
+    float: right;
+    width: 220px;
+    height: auto;
+    margin-left: 20px;
+    margin-bottom: 15px;
+    border: 3px solid #bdfded;
+    border-radius: 4px;
+}
+
+/* По центру без обтекания */
+.img-center-container {
+    text-align: center;
+    margin: 50px 0;
+    clear: both;
+}
+
+.img-center {
+    display: inline-block;
+    max-width: 100%;
+    height: 500px;
+    width: 900px;
+    border: 3px solid #bdfded;
+    
+}
+
+/* 
+   Списки (три разных вида)
+*/
+/* Нумерованный список */
+.history-list {
+    margin: 15px 0 15px 20px;
+    padding-left: 0;
+}
+
+.history-list li {
+    margin-bottom: 8px;
+}
+
+/* Маркированный список со стандартным маркером */
+.standard-list {
+    list-style-type: square; 
+    margin: 15px 0;
+    padding-left: 25px;
+}
+
+
+/* Маркированный список с маркером-картинкой */
+.image-marker-list,
+.image-marker-list2,
+.image-marker-list3{
+  list-style: none; 
+  margin: 15px 0;
+  padding-left: 0;   
+}
+.image-marker-list li,
+.image-marker-list2 li,
+.image-marker-list3 li {
+  position: relative;
+  padding-left: 30px; 
+  margin-bottom: 6px;
+}
+.image-marker-list li::before,
+.image-marker-list2 li::before,  
+.image-marker-list3 li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%); 
+  width: 20px;  
+  height: 20px; 
+  background-size: contain; 
+  background-repeat: no-repeat;
+}
+  .image-marker-list li::before {
+    background-image: url("minion.jpg"); 
+}
+
+.image-marker-list2 li::before {
+  background-image: url("boom.jpg"); 
+}
+  .image-marker-list3 li::before {
+  background-image: url("bam.jpg"); 
+}
+
+
+/* 
+   Таблица 
+*/
+
+.styled-table {
+    width: 100%;
+    border-collapse: collapse; /* Слияние рамок в одну */
+    margin: 25px 0;
+    font-size: 13px;
+    box-shadow: 0 2px 5px rgb(78, 192, 241);
+}
+
+.styled-table th, 
+.styled-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border: 1px solid #9db6da;
+}
+
+.styled-table theological th {
+    background-color: #004488;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.styled-table tbody tr {
+    border-bottom: 1px solid #121111;
+    background-color: #0e393c;
+}
+
+/* Чередование цветов строк (зебра) */
+.styled-table tbody tr.accent-row {
+    background-color: #15102f;
+}
+
+.styled-table tbody tr:hover {
+    background-color: #121111;
+}
+
+.styled-table tfoot td {
+    font-style: italic;
+    background-color: #121111;
+    color: #555555;
+}
+
+
+
+/* 
+   Подсветка синтаксиса в стиле IDE 
+*/
+.ide-code {
+    background-color: #1e1e1e; 
+    color: #d4d4d4;         
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto;         
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 13px;
+    tab-size: 4;
+    border-left: 5px solid #0066cc;
+}
+
+.code-directive { color: #9b59b6; } /* Директивы препроцессора (#include) */
+.code-keyword   { color: #569cd6; font-weight: bold; } /* Ключевые слова (class, private, int) */
+.code-type      { color: #4ec9b0; } /* Типы данных и стандартная библиотека */
+.code-function  { color: #dcdcaa; } /* Названия функций */
+.code-string    { color: #ce9178; } /* Строковые литералы */
+.code-comment   { color: #6a9955; font-style: italic; } /* Комментарии */
+.code-number    { color: #b5cea8; } /* Числа */
+
+/*
+
+*/
+.highlight { background-color: #1c7099; padding: 2px; }
+.company-name { letter-spacing: 2px; font-weight: bold; color: #1c7099; }
+.tag-cloud, .property-cloud {
+    background-color: #f0f0f0;
+    padding: 10px;
+    border-radius: 4px;
+    word-break: break-word;
+}
+.tag-cloud code, .property-cloud code {
+    background-color: #fff;
+    padding: 2px 5px;
+    margin: 2px;
+    display: inline-block;
+    border: 1px solid #ccc;
+    font-size: 12px;
+}
+
+.main-footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+    margin-top: 40px;
+}
+.main-footer a { color: #00aaff; text-decoration: none; }

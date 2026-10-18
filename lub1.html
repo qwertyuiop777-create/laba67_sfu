@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>История и обзор языка программирования C++</title>
+    
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Язык программирования C++: От истоков до современности</h1>
+        
+    </header>
+
+    <!-- якорные ссылки -->
+    <nav class="table-of-contents">
+        <h2>Содержание статьи</h2>
+        <ol>
+            <li><a href="#history">История создания C++</a></li>
+            <li><a href="#overview">Краткий обзор языка и стандарты</a></li>
+            <li><a href="#code-examples">Практические примеры кода</a></li>
+            <li><a href="#tech-specs">Техническая информация (Теги и CSS)</a></li>
+        </ol>
+    </nav>
+
+    <main class="content-container">
+
+        <!-- Раздел 1 -->
+        <section id="history" class="article-section">
+            <h2>1. История создания языка</h2>
+            <div class="section-content">
+    
+                <img src="BS.jpg" alt="Бьёрн Страуструп" class="img-left">
+                <p>
+                    Разработка языка программирования C++ началась в начале 1980-х годов. Его создателем является датский учёный <strong class="highlight">Бьёрн Страуструп</strong>, работавший в известной исследовательской лаборатории <span class="company-name">Bell Labs</span>. Главной идеей Страуструпа было расширение популярного языка C (Си)  возможностями объектно-ориентированного программирования.
+                </p>
+                <p>
+                    Изначально новый язык получил лаконичное название <q>C с классами</q> (C with Classes). Автор стремился совместить скорость работы, присущую низкоуровневому Си, с высоким уровнем абстракции. В 1983 году язык был официально переименован в привычный нам <em>C++</em>, где символ инкремента <code>++</code> остроумно намекает на эволюционное улучшение исходного Си.
+                </p>
+                <p>
+                    Хронология ключевых этапов развития языка представлена ниже:
+                </p>
+                <!-- Нумерованный список -->
+                <ol class="history-list">
+                    <li>1979 год — Начало работы над расширением "C с классами".</li>
+                    <li>1983 год — Официальное переименование проекта в C++.</li>
+                    <li>1985 год — Выпуск первого коммерческого релиза и выход книги «Язык программирования C++».</li>
+                    <li>1998 год — Публикация первого международного стандарта ISO/IEC 14882:1998 (C++98).</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Раздел 2 -->
+        <section id="overview" class="article-section">
+            <h2>2. Краткий обзор языка</h2>
+            <div class="section-content">
+                <img src="с++.jpeg" alt="C++ Обзор" class="img-right">
+                <p>
+                    <strong class="highlight">C++ </strong>— это компилируемый, статически типизированный язык программирования общего назначения. Он поддерживает самые разнообразные парадигмы программирования, включая процедурную, объектно-ориентированную (ООП) и обобщённую (шаблоны). За свою гибкость и колоссальную производительность C++ заслужил мировое признание.
+                </p>
+                
+                <p>Основные принципы философии создателей C++ можно охарактеризовать следующими тезисами:</p>
+                <!-- Маркированный список  -->
+                <ul class="standard-list">
+                    <li>Получайте максимальную скорость работы без компромиссов.</li>
+                    <li>Вы не должны платить за то, что не используете (Zero-overhead principle).</li>
+                    <li>Предоставляйте программисту полный контроль над системными ресурсами и памятью.</li>
+                </ul>
+
+                <p>Сферы применения C++ невероятно обширны. Векторный список ниже иллюстрирует ключевые ИТ-индустрии:</p>
+                <!-- Маркированный список с маркер картинкой -->
+                <ul class="image-marker-list">
+                    <li>Разработка игровых движков ААА-класса (Unreal Engine).</li>
+                    <li>Создание операционных систем (компоненты Windows, macOS, Linux).</li>
+                    <li>Высоконагруженный финансовый софт и торговые роботы.</li>
+                    <li>Встраиваемые системы (Robotics, IoT, автомобильные контроллеры).</li>
+                </ul>
+
+                <h3>Стандартизация и эволюция версий</h3>
+                <p>
+                    Развитие языка строго контролируется комитетом ISO. Текущую ситуацию и характеристики ключевых эпох языка наглядно демонстрирует приведенная ниже таблица:
+                </p>
+
+                <!-- Таблица по примеру -->
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th>Эпоха (Стандарт)</th>
+                            <th>Год утверждения</th>
+                            <th>Главные нововведения</th>
+                            <th>Статус поддержки</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>C++98 / C++03</td>
+                            <td>1998 / 2003</td>
+                            <td>Базовый синтаксис, STL (Шаблоны контейнеров)</td>
+                            <td>Устаревший</td>
+                        </tr>
+                        <tr class="accent-row">
+                            <td>C++11</td>
+                            <td>2011</td>
+                            <td>Ключевое слово <code>auto</code>, лямбда-выражения, умные указатели</td>
+                            <td>Классический стандарт</td>
+                        </tr>
+                        <tr>
+                            <td>C++17</td>
+                            <td>2017</td>
+                            <td>Structured bindings, <code>std::optional</code>, улучшенные шаблоны</td>
+                            <td>Активно используется</td>
+                        </tr>
+                        <tr class="accent-row">
+                            <td>C++20 / C++23</td>
+                            <td>2020 / 2023</td>
+                            <td>Концепты (Concepts), модули (Modules), Корутины</td>
+                            <td>Современный стандарт</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="4">Данные актуальны на 2026 год. Подробнее на <a href="https://isocpp.org" target="_blank" rel="noopener">официальном сайте ISO C++</a>.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- Раздел 3 -->
+        <section id="code-examples" class="table-of-contents">
+            <h2>3. Примеры кода с подсветкой синтаксиса</h2>
+            <div class="section-content">
+                <p>
+                    <a href="#code2">Ниже</a> представлен пример классической программы на C++, демонстрирующий создание базового класса, использование современного умного указателя и вывод данных на экран в стиле темных тем популярных сред разработки (IDE), а также <a href="#code">программа</a> , которая отслеживает нажатия клавиш на клавиатуре в режиме реального времени внутри большого цикла.
+                </p>
+
+                
+                <div id = "code", class="img-center-container">
+                    <img src="code.jpg" alt="Код C++" class="img-center">
+                </div>
+
+                <!-- Подсветка синтаксиса  -->
+                <pre id = "code2" class="ide-code"><code><span class="code-directive">#include &lt;iostream&gt;</span>
+<span class="code-directive">#include &lt;memory&gt;</span>
+<span class="code-directive">#include &lt;string&gt;</span>
+
+<span class="code-keyword">class</span> <span class="code-type">Developer</span> {
+<span class="code-keyword">private</span>:
+    <span class="code-type">std::string</span> name;
+<span class="code-keyword">public</span>:
+    <span class="code-type">Developer</span>(<span class="code-keyword">const</span> <span class="code-type">std::string</span>&amp; dev_name) : name(dev_name) {}
+    
+    <span class="code-type">void</span> <span class="code-function">sayHello</span>() <span class="code-keyword">const</span> {
+        <span class="code-type">std::cout</span> &lt;&lt; <span class="code-string">"Привет, мир! Я пишу на C++, меня зовут "</span> &lt;&lt; name &lt;&lt; <span class="code-type">std::endl</span>;
+    }
+};
+
+<span class="code-type">int</span> <span class="code-function">main</span>() {
+    <span class="code-comment">// Используем современный умный указатель std::unique_ptr (C++11)</span>
+    <span class="code-keyword">auto</span> dev = <span class="code-type">std::make_unique</span>&lt;<span class="code-type">Developer</span>&gt;(<span class="code-string">"Алексей"</span>);
+    dev-&gt;<span class="code-function">sayHello</span>();
+    
+    <span class="code-keyword">return</span> <span class="code-number">0</span>;
+}</code></pre>
+            </div>
+        </section>
+
+        <!-- Раздел 4 -->
+        <section id="tech-specs" class="article-section">
+            <h2>4. Список использованных инструментов</h2>
+                        <h2>Использованные CSS-классы проекта</h2>
+                <!--Использованные CSS-классы -->
+        <section class="tech-report-section">
+
+            <div class="section-content">
+            <ul class="image-marker-list2">
+                <li><code>.main-header</code> — Контейнер для главного заголовка и шапки страницы.</li>
+                <li><code>.subtitle</code> — Стилизация подзаголовка статьи.</li>
+                <li><code>.table-of-contents</code> — Блок навигации по содержанию (якорные ссылки).</li>
+                <li><code>.content-container</code> — Основной ограничивающий контейнер для контента.</li>
+                <li><code>.article-section</code> — Стилизация разделов и смысловых блоков статьи.</li>
+                <li><code>.section-content</code> — Внутренний контейнер для текста и медиа внутри секции.</li>
+                <li><code>.img-left</code> — Класс для выравнивания картинок по левому краю с обтеканием.</li>
+                <li><code>.img-right</code> — Класс для выравнивания картинок по правому краю с обтеканием.</li>
+                <li><code>.img-center-container</code> — Блок-обертка для центрирования картинок.</li>
+                <li><code>.img-center</code> — Класс изображения для размещения по центру без обтекания.</li>
+                <li><code>.highlight</code> — Выделение ключевых имен в тексте.</li>
+                <li><code>.company-name</code> — Стилизация названий брендов и компаний.</li>
+                <li><code>.history-list</code> — Класс для нумерованного списка хронологии событий.</li>
+                <li><code>.standard-list</code> — Список со стандартными встроенными маркерами.</li>
+                <li><code>.image-marker-list</code> — Маркированный список с индивидуальной картинкой вместо маркера.</li>
+                <li><code>.styled-table</code> — Стилизация и оформление таблицы стандартов.</li>
+                <li><code>.accent-row</code> — Подсветка отдельных (акцентных) строк таблицы.</li>
+                <li><code>.ide-code</code> — Оформление блока кода под темную тему сред разработки.</li>
+                <li><code>.code-directive</code> — Подсветка препроцессорных директив C++ (#include).</li>
+                <li><code>.code-keyword</code> — Окрашивание ключевых слов языка (class, private, int).</li>
+                <li><code>.code-type</code> — Стилизация встроенных и стандартных типов данных.</li>
+                <li><code>.code-function</code> — Подсветка названий функций и методов (main, sayHello).</li>
+                <li><code>.code-string</code> — Окрашивание текстовых строк внутри кода.</li>
+                <li><code>.code-comment</code> — Стилизация комментариев программиста в коде.</li>
+                <li><code>.code-number</code> — Подсветка числовых значений в кодовой вставке.</li>
+            </ul>
+        </section>
+
+        <!-- Примененные CSS-свойства -->
+         <h2>Примененные CSS-свойства и директивы</h2>
+        <section class="tech-report-section">
+            
+            <ul class="image-marker-list3">
+                <li><code>@font-face</code> — Директива для создания правила и подключения кастомных шрифтов.</li>
+                <li><code>font-family</code> — Задание семейства шрифтов (локальных, кастомных или системных).</li>
+                <li><code>font-size</code> — Определение размера шрифта для текста, списков и заголовков.</li>
+                <li><code>font-weight</code> — Установка насыщенности шрифта (например, bold или normal).</li>
+                <li><code>font-style</code> — Управление стилем начертания текста (обычный или курсив).</li>
+                <li><code>line-height</code> — Задание межстрочного интервала для улучшения читаемости.</li>
+                <li><code>letter-spacing</code> — Регулирование межбуквенного расстояния (трекинг).</li>
+                <li><code>text-transform</code> — Преобразование регистра текста (в коде используется uppercase для заглавных букв).</li>
+                <li><code>color</code> — Установка основного цвета текстовых символов.</li>
+                <li><code>background-color</code> — Определение цвета заднего фона для страницы, таблиц и блоков.</li>
+                <li><code>background-image</code> — Подключение графического файла (картинки) в качестве фона или маркера.</li>
+                <li><code>background-size</code> — Масштабирование фонового изображения (значение contain для автоподгона размеров).</li>
+                <li><code>background-repeat</code> — Запрет или разрешение размножения фона по площади (no-repeat).</li>
+                <li><code>margin</code> / <code>margin-bottom</code> — Внешние отступы элементов для создания пространства между блоками.</li>
+                <li><code>padding</code> / <code>padding-left</code> — Внутренние отступы внутри элементов и контейнеров.</li>
+                <li><code>box-sizing</code> — Изменение алгоритма расчета ширины и высоты элементов (border-box).</li>
+                <li><code>position</code> — Позиционирование элементов на странице (используются relative и absolute).</li>
+                <li><code>top</code> / <code>left</code> — Координаты смещения для абсолютно позиционированных элементов.</li>
+                <li><code>transform</code> — Применение трансформаций (translateY для выравнивания картинок точно по центру строки).</li>
+                <li><code>width</code> / <code>height</code> — Ограничение ширины и высоты блоков или картинок-маркеров.</li>
+                <li><code>list-style</code> / <code>list-style-none</code> — Полное управление отображением маркеров списков.</li>
+            </ul>
+            </div>
+        </section>
+
+
+                    
