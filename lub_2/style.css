@@ -1,0 +1,48 @@
+
+html, body {
+            height: 100%;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        @media (min-width: 768px) {
+            body {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+            }
+        }
+   
+        .ticket-numbers {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+        }
+
+        .digit {
+            display: flex;
+            flex-direction: column;
+            gap: 4px; 
+        }
+
+        .row {
+            display: flex;
+            flex-direction: row;
+            gap: 4px; 
+        }
+
+       
+        .pixel {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+        }
+        
+        .fill {
+            background-color: #8e0c9c;
+        }

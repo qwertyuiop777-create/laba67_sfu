@@ -1,0 +1,305 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #000;
+    font: 16px Arial, sans-serif;
+}
+
+.layout {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.row, .pair, .green-left {
+    display: flex;
+}
+
+.cell, .pair, .green-left {
+    flex-shrink: 0;
+}
+
+.cell {
+    height: 150px;
+    border: 15px solid #000;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* цвета */
+
+.color-cd5c5c { background: #CD5C5C; }
+.color-dc143c { background: #DC143C; }
+.color-8b0000 { background: #8B0000; }
+.color-ff0000 { background: #FF0000; }
+.color-ffc0cb { background: #FFC0CB; }
+.color-ff69b4 { background: #FF69B4; }
+.color-c71585 { background: #C71585; }
+.color-adff2f { background: #ADFF2F; }
+.color-00ff00 { background: #00FF00; }
+.color-32cd32 { background: #32CD32; }
+.color-00fa9a { background: #00FA9A; }
+.color-2e8b57 { background: #2E8B57; }
+.color-006400 { background: #006400; }
+.color-9acd32 { background: #9ACD32; }
+.color-808000 { background: #808000; }
+.color-ffa07a { background: #FFA07A; }
+.color-ff4500 { background: #FF4500; }
+.color-bc8f8f { background: #BC8F8F; }
+.color-f4a460 { background: #F4A460; }
+.color-d2691e { background: #D2691E; }
+.color-8b4513 { background: #8B4513; }
+.color-a52a2a { background: #A52A2A; }
+
+
+/* Разрешение 1200 */
+
+/* красные */
+
+.red .cell {
+    width: 25%;
+}
+
+/* розовые*/
+.pink {
+    flex-flow: column wrap;
+    height: 300px;
+    align-content: flex-start;
+}
+
+.p1, .p2 {
+    width: 33.333333%;
+}
+
+.p3 {
+    width: 66.666667%;
+    height: 300px;
+}
+
+/* зеленые */
+
+.green {
+    flex-flow: column wrap;
+    height: 450px;
+    align-content: flex-start;
+}
+
+.green-left {
+    flex-direction: column;
+    width: 25%;
+    height: 450px;
+}
+
+.green-left .cell {
+    height: 225px;
+}
+
+
+.g3, .g8, .green .pair {
+    width: 37.5%;
+}
+
+.g3, .g8 {
+    height: 300px;
+}
+
+.green .pair .cell {
+    width: 50%;
+    height: 100%;
+}
+
+.green .pair {
+    height: 150px;
+}
+
+.green-left {
+    order: 1;
+}
+
+.g3 {
+    order: 2;
+}
+
+.green-a {
+    order: 3;
+}
+
+.green-b {
+    order: 4;
+}
+
+.g8 {
+    order: 5;
+}
+
+/* оранжевые*/
+
+.orange {
+    justify-content: space-around;
+}
+
+.orange .cell {
+    width: 16.666667%;
+}
+
+/* коричневые  */
+.brown {
+    flex-flow: column wrap;
+    height: 300px;
+    align-content: flex-start;
+}
+
+.b1, .b2 {
+    width: 25%;
+    height: 300px;
+}
+
+.brown .pair, .b5 {
+    width: 50%;
+}
+
+.brown .pair {
+    height: 150px;
+}
+
+.brown .pair .cell {
+    width: 50%;
+}
+
+
+/* Разрешение 768 */
+
+@media (max-width: 1199px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .red .cell {
+        width: 33.333333%;
+    }
+
+    .red .r3 {
+        display: none;
+    }
+
+    .pink {
+        flex-flow: row wrap;
+    }
+
+    .p1, .p2 {
+        width: 50%;
+    }
+
+    .p3 {
+        width: 100%;
+        height: 150px;
+    }
+
+    .green-left .g1 {
+        height: 300px;
+    }
+
+    .green-left .g2 {
+        height: 150px;
+    }
+
+    .green-b {
+        order: 3;
+    }
+
+    .green .green-a {
+        order: 4;
+        height: 300px;
+    }
+
+    .g8 {
+        height: 150px;
+    }
+
+    .orange .cell {
+        width: 33.333333%;
+    }
+
+    .b2 {
+        display: none;
+    }
+
+    .b1, .brown .pair, .b5 {
+        width: 33.333333%;
+        height: 300px;
+    }
+
+    .brown .pair {
+        flex-direction: column;
+    }
+
+    .brown .pair .cell {
+        width: 100%;
+    }
+}
+
+
+/* Разрешение 320 */
+
+@media (max-width: 767px) {
+
+    body {
+        font-size: 12px;
+    }
+
+    .red .r1 {
+        width: 66.666667%;
+    }
+
+    .red .r2 {
+        display: none;
+    }
+
+    .red .r4 {
+        width: 33.333333%;
+    }
+
+    .pink {
+        height: 600px;
+    }
+
+    .pink .cell {
+        height: 300px;
+    }
+
+    .green {
+        flex-flow: column nowrap;
+        height: 600px;
+    }
+
+    .green-left, .g8 {
+        display: none;
+    }
+
+    .g3, .green .pair {
+        width: 100%;
+    }
+
+    .green .green-a {
+        height: 150px;
+    }
+
+    .orange .cell {
+        width: 50%;
+    }
+
+    .brown {
+        flex-flow: column nowrap;
+        height: 900px;
+    }
+
+    .b1, .brown .pair, .b5 {
+        width: 100%;
+    }
+}
