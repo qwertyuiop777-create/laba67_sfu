@@ -1,0 +1,182 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background-color: #efd6ff;
+    color: #333;
+}
+
+.registration {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+h1 {
+    text-align: center;
+    color: #3f0158;
+    margin-top: 0;
+}
+
+p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+fieldset {
+    border: 1px solid #ccd3dd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: #3f0158;
+    padding: 0 10px;
+}
+
+.field {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.field > label,
+.field > span {
+    flex: 0 0 180px;
+}
+
+.field > input,
+.field > select,
+.field > textarea {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccd3dd;
+    border-radius: 5px;
+    background-color: #fafafa;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 1px solid #3f0158;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: transparent;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.gender {
+    display: flex;
+    gap: 20px;
+}
+
+.agreement {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+button {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    background-color: #680092;
+    color: white;
+}
+
+button[type="reset"] {
+    background-color: #f8ddff;
+    color: #333;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* Мобильная версия */
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .registration {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    fieldset {
+        padding: 15px;
+    }
+
+    .field {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .field > label {
+        display: none;
+    }
+
+    .field > span {
+        flex: auto;
+    }
+
+    .field > label[for="birthday"],
+    .field > label[for="avatar"] {
+        display: block;
+        flex: auto;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+        color: #888;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация в социальной сети</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form class="registration">
+        <h1>Регистрация</h1>
+        <p>Создайте свой аккаунт в социальной сети</p>
+
+        <fieldset>
+            <legend>Личные данные</legend>
+
+            <div class="field">
+                <label for="name">Имя</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Имя" required>
+            </div>
+
+            <div class="field">
+                <label for="surname">Фамилия</label>
+                <input type="text" id="surname" name="surname"
+                       placeholder="Фамилия" required>
+            </div>
+
+            <div class="field">
+                <label for="birthday">Дата рождения</label>
+                <input type="date" id="birthday" name="birthday" required>
+            </div>
+
+            <div class="field">
+                <span>Пол</span>
+                <div class="gender">
+                    <label>
+                        <input type="radio" name="gender" value="male">
+                        Мужской
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="female">
+                        Женский
+                    </label>
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="city">Город</label>
+                <select id="city" name="city">
+                    <option value="">Выберите город</option>
+                    <option>Красноярск</option>
+                    <option>Москва</option>
+                    <option>Санкт-Петербург</option>
+                    <option>Иркутск</option>
+                    <option>Другой город</option>
+                </select>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Данные аккаунта</legend>
+
+            <div class="field">
+                <label for="login">Логин</label>
+                <input type="text" id="login" name="login"
+                       placeholder="Логин" required>
+            </div>
+
+            <div class="field">
+                <label for="email">Электронная почта</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Электронная почта" required>
+            </div>
+
+            <div class="field">
+                <label for="phone">Номер телефона</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Номер телефона">
+            </div>
+
+            <div class="field">
+                <label for="password">Пароль</label>
+                <input type="password" id="password" name="password"
+                       placeholder="Пароль" minlength="8" required>
+            </div>
+
+            <div class="field">
+                <label for="repeat">Повторите пароль</label>
+                <input type="password" id="repeat" name="repeat"
+                       placeholder="Повторите пароль" required>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Дополнительная информация</legend>
+
+            <div class="field">
+                <label for="avatar">Фотография профиля</label>
+                <input type="file" id="avatar" name="avatar"
+                       accept="image/*">
+            </div>
+
+            <div class="field">
+                <label for="about">О себе</label>
+                <textarea id="about" name="about" rows="4"
+                          placeholder="Расскажите о себе"></textarea>
+            </div>
+        </fieldset>
+
+        <label class="agreement">
+            <input type="checkbox" name="agreement" required>
+            Я принимаю условия пользовательского соглашения
+        </label>
+
+        <label class="agreement">
+            <input type="checkbox" name="notifications">
+            Получать уведомления на электронную почту
+        </label>
+
+        <div class="buttons">
+            <button type="submit">Зарегистрироваться</button>
+            <button type="reset">Очистить форму</button>
+        </div>
+
+    </form>
+
+</body>
+</html>
