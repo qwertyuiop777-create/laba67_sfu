@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практическая работа 5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Практическая работа 5</h1>
+
+    <div class="task">
+        <h2>Задание 1. Простое число</h2>
+
+        <p>Дано число. Определить, является ли оно простым или нет.</p>
+
+        <label>Введите число:</label>
+        <input type="number" id="number1" placeholder="Например: 17">
+
+        <button onclick="task1()">Получить ответ</button>
+
+        <label>Результат:</label>
+        <input type="text" id="result1" class="answer" readonly>
+    </div>
+
+    <div class="task">
+        <h2>Задание 2. Часть А</h2>
+
+        <p>
+            Вычислить сумму элементов массива от начала до первого элемента,
+            синус которого является положительным числом.
+            Не использовать методы объекта Array.
+        </p>
+
+        <label>Введите числа через пробел:</label>
+        <input type="text" id="array1" placeholder="-1.5 -2.4 -0.5 1.2 4.5">
+
+        <button onclick="task2a()">Получить ответ</button>
+
+        <label>Результат:</label>
+        <input type="text" id="result2a" class="answer" readonly>
+    </div>
+
+    <div class="task">
+        <h2>Задание 2. Часть Б</h2>
+
+        <p>
+            Используя методы объекта Array, удалить из массива все элементы,
+            модуль целой части которых является числом,
+            все цифры которого чётные.
+        </p>
+
+        <label>Введите числа через пробел:</label>
+        <input type="text" id="array2" placeholder="24.5 13.2 -68.7 45.1">
+
+        <button onclick="task2b()">Получить ответ</button>
+
+        <label>Результат:</label>
+        <input type="text" id="result2b" class="answer" readonly>
+    </div>
+
+    <div class="task">
+        <h2>Задание 4. Количество слогов</h2>
+
+        <p>Дана строка. Подсчитать количество слогов в слове.</p>
+
+        <label>Введите слово:</label>
+        <input type="text" id="word" placeholder="Например: программирование">
+
+        <button onclick="task4()">Получить ответ</button>
+
+        <label>Результат:</label>
+        <input type="text" id="result4" class="answer" readonly>
+    </div>
+
+    <script>
+
+        // Задание 1
+        function task1() {
+            let value = document.getElementById("number1").value;
+            let n = Number(value);
+            let prostoe = true;
+            let result = document.getElementById("result1");
+
+            if (value == "" || !Number.isSafeInteger(n)) {
+                result.value = "Введите целое число";
+                return;
+            }
+
+            if (n < 2) {
+                prostoe = false;
+            } else {
+                for (let i = 2; i * i <= n; i++) {
+                    if (n % i == 0) {
+                        prostoe = false;
+                        break;
+                    }
+                }
+            }
+
+            if (prostoe == true) {
+                result.value = "Число простое";
+            } else {
+                result.value = "Число не является простым";
+            }
+        }
+
+        // Задание 2. Часть А
+
+        function task2a() {
+            let str = document.getElementById("array1").value.trim();
+            let result = document.getElementById("result2a");
+
+            if (str == "") {
+                result.value = "Введите числа";
+                return;
+            }
+
+            let arr = str.split(/\s+/);
+            let sum = 0;
+            let found = false;
+
+            for (let i = 0; i < arr.length; i++) {
+                arr[i] = Number(arr[i]);
+
+                if (!Number.isFinite(arr[i])) {
+                    result.value = "Введите только числа";
+                    return;
+                }
+            }
+
+            for (let i = 0; i < arr.length; i++) {
+                sum = sum + arr[i];
+
+                if (Math.sin(arr[i]) > 0) {
+                    found = true;
+                    break;
+                }
+            }
+
+            if (found == true) {
+                result.value = "Сумма: " + Number(sum.toFixed(10));
+            } else {
+                result.value = "Подходящий элемент не найден";
+            }
+        }
+
+
+        // Часть б
+
+        function task2b() {
+            let str = document.getElementById("array2").value.trim();
+            let result = document.getElementById("result2b");
+
+            if (str == "") {
+                result.value = "Введите числа";
+                return;
+            }
+
+            let arr = str.split(/\s+/);
+
+            for (let i = 0; i < arr.length; i++) {
+                arr[i] = Number(arr[i]);
+
+                if (!Number.isFinite(arr[i]) || !Number.isSafeInteger(Math.trunc(arr[i]))) {
+                    result.value = "Введите корректные числа";
+                    return;
+                }
+            }
+
+            arr = arr.filter(function(num) {
+                let n = Math.abs(Math.trunc(num));
+                let digits = String(n);
+                let chet = true;
+
+                for (let i = 0; i < digits.length; i++) {
+                    if (Number(digits[i]) % 2 != 0) {
+                        chet = false;
+                    }
+                }
+
+                return !chet;
+            });
+
+            if (arr.length == 0) {
+                result.value = "Все элементы удалены";
+            } else {
+                result.value = arr.join(", ");
+            }
+        }
+        // Задание 4
+
+        function task4() {
+            let word = document.getElementById("word").value.trim().toLowerCase();
+            let result = document.getElementById("result4");
+
+            let glas = "аеёиоуыэюя";
+            let count = 0;
+
+            if (word == "" || !/^[а-яё]+$/i.test(word)) {
+                result.value = "Введите одно русское слово";
+                return;
+            }
+
+            for (let i = 0; i < word.length; i++) {
+                for (let j = 0; j < glas.length; j++) {
+                    if (word[i] == glas[j]) {
+                        count++;
+                    }
+                }
+            }
+
+            result.value = "Количество слогов: " + count;
+        }
+
+    </script>
+
+</body>
+</html>
