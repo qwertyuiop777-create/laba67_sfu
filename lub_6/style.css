@@ -1,0 +1,235 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #edf0f4;
+    color: #333;
+    margin: 20px;
+}
+
+.registration, .result {
+    max-width: 650px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color: #354e70;
+    margin-top: 0;
+}
+
+.registration > p {
+    text-align: center;
+}
+
+fieldset {
+    border: 1px solid #b9c5d4;
+    padding: 15px;
+    margin-bottom: 15px;
+    min-width: 0;
+}
+
+legend {
+    color: #354e70;
+    font-weight: bold;
+}
+
+.field {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.field > label, .field > span {
+    width: 40%;
+}
+
+.field > input, .field > select,
+.field > textarea, .gender {
+    width: 60%;
+    box-sizing: border-box;
+}
+
+.field > input, .field > select, .field > textarea {
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.gender label {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.agreement {
+    display: block;
+    margin: 10px 0;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 4px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #48658a;
+    color: white;
+    cursor: pointer;
+}
+
+button[type="reset"] {
+    background-color: #777;
+}
+
+
+
+.field > .wrong {
+    border: 1px solid #c52525;
+    background-color: #fff2f2;
+}
+
+.error {
+    color: #c52525;
+    font-size: 13px;
+    margin: 5px 0 0 40%;
+    width: 60%;
+    box-sizing: border-box;
+}
+
+.agreement .error {
+    display: block;
+    margin-left: 0;
+    width: 100%;
+}
+
+/* Блок с результатом */
+
+.result {
+    border-color: #719976;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+}
+
+.result:empty {
+    display: none;
+}
+
+/* Мобильная версия */
+
+@media (max-width: 550px) {
+    body {
+        margin: 10px;
+    }
+
+    .registration, .result {
+        padding: 12px;
+    }
+
+    .field > label, .field > span {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    .field > label[for="name"],
+    .field > label[for="surname"],
+    .field > label[for="login"],
+    .field > label[for="email"],
+    .field > label[for="phone"],
+    .field > label[for="password"],
+    .field > label[for="repeat"],
+    .field > label[for="about"] {
+        display: none;
+    }
+
+    .field > input, .field > select,
+    .field > textarea, .gender {
+        width: 100%;
+    }
+
+    .error {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+body {
+    background-color: #f5e6f4;
+    color: #49364f;
+}
+
+.registration, .result {
+    background-color: #fff8fc;
+    border-color: #d7b6df;
+}
+
+h1 {
+    color: #8b4e9e;
+}
+
+.registration > p {
+    color: #916d9c;
+}
+
+fieldset {
+    border-color: #d7b6df;
+    background-color: #fcf3fc;
+}
+
+legend {
+    color: #8b4e9e;
+}
+
+.field > input,
+.field > select,
+.field > textarea {
+    background-color: #ffffff;
+    border-color: #c9a5d5;
+}
+
+.field > input:focus,
+.field > select:focus,
+.field > textarea:focus {
+    border-color: #a45cb5;
+    outline: none;
+}
+
+button {
+    background-color: #a45cb5;
+    color: white;
+}
+
+button:hover {
+    background-color: #8b4e9e;
+}
+
+button[type="reset"] {
+    background-color: #efd0e6;
+    color: #693b79;
+}
+
+.result {
+    border-color: #a45cb5;
+}
+
+.field > .wrong {
+    border-color: #c52525;
+    background-color: #fff2f2;
+}
+
+.error {
+    color: #c52525;
+}
